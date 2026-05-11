@@ -3,7 +3,7 @@ import { useAuth } from '@/context/AuthContext'
 import { useTheme } from '@/context/ThemeContext'
 import {
   LayoutDashboard, BarChart2, Settings, CreditCard,
-  LogOut, Sun, Moon, BarChart3, Crown, X
+  LogOut, Sun, Moon, BarChart3, Crown, X, Mic
 } from 'lucide-react'
 import { Button } from '@/components/ui/button'
 import { cn } from '@/lib/utils'
@@ -11,6 +11,7 @@ import { cn } from '@/lib/utils'
 const NAV_ITEMS = [
   { to: '/dashboard', icon: LayoutDashboard, label: 'Dashboard' },
   { to: '/reports', icon: BarChart2, label: 'Reports' },
+  { to: '/voice-notes', icon: Mic, label: 'Voice Notes' },
   { to: '/settings', icon: Settings, label: 'Settings' },
   { to: '/billing', icon: CreditCard, label: 'Billing' },
 ]

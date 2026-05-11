@@ -11,6 +11,7 @@ import DashboardPage from '@/pages/DashboardPage'
 import ReportsPage from '@/pages/ReportsPage'
 import SettingsPage from '@/pages/SettingsPage'
 import BillingPage from '@/pages/BillingPage'
+import VoiceNotesPage from '@/pages/VoiceNotesPage'
 
 export default function App() {
   return (
@@ -36,6 +37,7 @@ export default function App() {
                 <Route path="/reports" element={<ReportsPage />} />
                 <Route path="/settings" element={<SettingsPage />} />
                 <Route path="/billing" element={<BillingPage />} />
+                <Route path="/voice-notes" element={<VoiceNotesPage />} />
               </Route>
             </Route>
 
