@@ -22,8 +22,8 @@
 <br/>
 
 [**🚀 Quick Start**](#-getting-started) &nbsp;·&nbsp;
-[**📸 Screenshots**](#-screenshots) &nbsp;·&nbsp;
 [**✨ Features**](#-features) &nbsp;·&nbsp;
+[**🎨 UI Design**](#-ui--design-system) &nbsp;·&nbsp;
 [**🎙️ Voice Notes**](#️-voice-notes-pro) &nbsp;·&nbsp;
 [**📦 Deploy**](#-deployment)
 
@@ -41,7 +41,7 @@
   <tr>
     <td width="50%" align="center">
       <img src="docs/screenshot-dashboard.png" alt="Analytics Dashboard" width="100%" style="border-radius:8px"/>
-      <br/><sub><b>📊 Analytics Dashboard</b> — KPI cards, 4 live charts, date range filters</sub>
+      <br/><sub><b>📊 Analytics Dashboard</b> — Animated KPI cards, 4 live charts, date range filters</sub>
     </td>
     <td width="50%" align="center">
       <img src="docs/screenshot-voice-notes.png" alt="Voice Notes" width="100%" style="border-radius:8px"/>
@@ -83,10 +83,10 @@
       <td>📊 <b>Interactive Charts</b></td>
       <td align="center">✅</td>
       <td align="center">✅</td>
-      <td>Line · Bar · Area · Pie charts via Recharts</td>
+      <td>Line · Bar · Area · Pie charts via Recharts with gradient strokes &amp; glow</td>
     </tr>
     <tr>
-      <td>🔐 <b>Auth & Profiles</b></td>
+      <td>🔐 <b>Auth &amp; Profiles</b></td>
       <td align="center">✅</td>
       <td align="center">✅</td>
       <td>Signup · Login · Session management via Supabase</td>
@@ -104,10 +104,22 @@
       <td>Desktop · Tablet · Mobile optimised</td>
     </tr>
     <tr>
+      <td>🎨 <b>Animated UI</b></td>
+      <td align="center">✅</td>
+      <td align="center">✅</td>
+      <td>30+ keyframe animations · glassmorphism · micro-interactions</td>
+    </tr>
+    <tr>
+      <td>🔢 <b>Animated KPI Counters</b></td>
+      <td align="center">✅</td>
+      <td align="center">✅</td>
+      <td>EaseOutCubic count-up on mount, trend badges, progress dots</td>
+    </tr>
+    <tr>
       <td>🤖 <b>AI Insights</b></td>
       <td align="center">🔒</td>
       <td align="center">✅</td>
-      <td>Gemini-powered trend analysis & recommendations</td>
+      <td>Gemini-powered trend analysis &amp; recommendations</td>
     </tr>
     <tr>
       <td>🎙️ <b>Voice Notes</b></td>
@@ -123,6 +135,50 @@
     </tr>
   </tbody>
 </table>
+
+<br/>
+
+---
+
+## 🎨 UI & Design System
+
+> A complete premium frontend overhaul featuring glassmorphism, rich animations, and interactive widgets.
+
+<br/>
+
+### Design Tokens & Animations (`index.css`)
+
+| Category | Details |
+|---|---|
+| **Fonts** | Inter (UI) · JetBrains Mono (code/numbers) via Google Fonts |
+| **Keyframe animations** | `fadeInUp/Down/Left/Right`, `float`, `shimmer`, `pulse-glow`, `gradient-shift`, `spin-slow`, `border-glow`, `ripple`, `scaleIn` and more |
+| **Glassmorphism** | `.glass-dark`, `.glass-card` — backdrop blur + transparency layers |
+| **Glow shadows** | `.glow-violet`, `.glow-cyan`, `.glow-emerald`, `.glow-amber` |
+| **Text gradients** | `.text-gradient-violet`, `.text-gradient-multi`, `.text-gradient-warm` |
+| **Mesh backgrounds** | `.bg-mesh-dark` with radial gradient layers |
+| **Status dots** | `.status-dot-online` pulsing indicator |
+| **Scrollbar** | `.scrollbar-thin` — minimal violet-tinted scrollbar |
+
+### Sticker / Badge System
+
+```
+.badge-new   →  violet→cyan gradient  +  pulse-glow animation
+.badge-pro   →  amber→red  gradient   +  amber drop shadow
+.badge-hot   →  red→pink   gradient
+.badge-beta  →  emerald→teal gradient
+```
+
+### Component Highlights
+
+| Component | What's New |
+|---|---|
+| **Sidebar** | Animated nav with stagger delays · Live status dot on logo · Quick stats strip · Notification bell with count badge · Gradient avatar with online ring |
+| **DashboardLayout** | Premium topbar · Page emoji titles · ⌘K search shortcut · Notification ping animation |
+| **KPICards** | **Animated number count-up** (easeOutCubic) · Shimmer skeletons · Trend pill badges · Mini progress dot indicators · Card lift hover |
+| **Charts** | Gradient line strokes · SVG glow filter · Pie chart center overlay · Glassmorphism tooltips · Badge chips per chart |
+| **Login / Signup** | Floating particle decorations · Animated ambient orbs · Glassmorphism card · Password show/hide · Password strength meter · Animated success state |
+| **Settings** | **4-tab UI** (Profile · Security · Notifications · Preferences) · Animated toggle switches · Avatar hero card · Danger zone |
+| **Billing** | Testimonials section · Trust badge strip · Lock icons on free features · Pro card glow ring · `RECOMMENDED` sticker badge |
 
 <br/>
 
@@ -190,11 +246,15 @@ InsightIQ ships a full **Whisper-style voice note tool** built natively into the
 <table>
   <tr>
     <td><b>Frontend</b></td>
-    <td>React 19 · Vite · TypeScript</td>
+    <td>React 19 · Vite 8 · TypeScript 5</td>
   </tr>
   <tr>
     <td><b>Styling</b></td>
-    <td>Tailwind CSS · shadcn/ui</td>
+    <td>Tailwind CSS 3 · shadcn/ui · Custom animations · Glassmorphism</td>
+  </tr>
+  <tr>
+    <td><b>Fonts</b></td>
+    <td>Inter · JetBrains Mono (Google Fonts)</td>
   </tr>
   <tr>
     <td><b>Database</b></td>
@@ -206,7 +266,7 @@ InsightIQ ships a full **Whisper-style voice note tool** built natively into the
   </tr>
   <tr>
     <td><b>Charts</b></td>
-    <td>Recharts</td>
+    <td>Recharts — gradient strokes, SVG glow filters, glassmorphism tooltips</td>
   </tr>
   <tr>
     <td><b>AI Insights</b></td>
@@ -235,7 +295,7 @@ InsightIQ ships a full **Whisper-style voice note tool** built natively into the
 ### Prerequisites
 
 <details>
-<summary><b>Services & API keys needed</b></summary>
+<summary><b>Services &amp; API keys needed</b></summary>
 
 <br/>
 
@@ -322,30 +382,32 @@ InsightIQ/
 ├── src/
 │   ├── components/
 │   │   ├── ui/                  # shadcn/ui base components
-│   │   ├── Sidebar.tsx          # Nav: Dashboard · Reports · Voice Notes · Settings · Billing
-│   │   ├── DashboardLayout.tsx
-│   │   ├── Charts.tsx           # Recharts wrappers (Line/Bar/Area/Pie)
-│   │   └── KPICards.tsx
+│   │   ├── Sidebar.tsx          # Animated nav · status dots · quick stats · notification badge
+│   │   ├── DashboardLayout.tsx  # Premium topbar · search shortcut · page titles
+│   │   ├── Charts.tsx           # Recharts wrappers — gradient strokes, glow filters, glassmorphism tooltips
+│   │   └── KPICards.tsx         # Animated count-up · trend badges · shimmer skeletons
 │   ├── context/
 │   │   ├── AuthContext.tsx      # Supabase auth · profile · isPro flag
 │   │   └── ThemeContext.tsx
 │   ├── lib/
 │   │   ├── supabase.ts
 │   │   ├── gemini.ts            # Gemini AI insights
-│   │   ├── groq.ts              # Groq voice note summarisation ✨ NEW
+│   │   ├── groq.ts              # Groq voice note summarisation
 │   │   └── stripe.ts
 │   ├── pages/
-│   │   ├── DashboardPage.tsx
-│   │   ├── ReportsPage.tsx
-│   │   ├── VoiceNotesPage.tsx   # Voice Notes — Pro gated ✨ NEW
-│   │   ├── SettingsPage.tsx
-│   │   ├── BillingPage.tsx
-│   │   ├── LoginPage.tsx
-│   │   └── SignupPage.tsx
+│   │   ├── DashboardPage.tsx    # Status bar · animated KPIs · AI insights · quick actions
+│   │   ├── ReportsPage.tsx      # Export/Filter buttons · report summary cards
+│   │   ├── VoiceNotesPage.tsx   # Voice Notes — Pro gated
+│   │   ├── SettingsPage.tsx     # 4-tab UI · toggle switches · preferences · danger zone
+│   │   ├── BillingPage.tsx      # Plan hero · testimonials · trust strip · Pro glow card
+│   │   ├── LoginPage.tsx        # Floating particles · glassmorphism · password toggle
+│   │   └── SignupPage.tsx       # Stats grid · strength meter · success animation
+│   ├── index.css                # 30+ animations · glassmorphism · badge stickers · glow utilities
 │   └── utils/
 │       └── analytics.ts
 ├── supabase/
 │   └── migrations/
+├── tailwind.config.js           # Custom animations · glow shadows · font families
 └── docs/                        # Screenshots
 ```
 
